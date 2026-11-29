@@ -1,0 +1,26 @@
+2026/11/29 20:18:23.456415 [INFO] ╔══════════════════════════════════════════════╗
+2026/11/29 20:18:23.456439 [INFO] ║     COLLECTOR: Merge Worker Results          ║
+2026/11/29 20:18:23.456443 [INFO] ╚══════════════════════════════════════════════╝
+2026/11/29 20:18:23.456710 [INFO]   Worker 0 (GitHub_Actions_1000015360): status=complete, processed=474431, healthy=15438, remaining=0
+2026/11/29 20:18:23.463601 [INFO]   → Collected 15438 healthy configs from worker_0
+2026/11/29 20:18:23.463679 [INFO]   Worker 1 (GitHub_Actions_1000015358): status=complete, processed=474430, healthy=10457, remaining=0
+2026/11/29 20:18:23.467962 [INFO]   → Collected 10457 healthy configs from worker_1
+2026/11/29 20:18:23.468067 [INFO]   Worker 2 (GitHub_Actions_1000015359): status=complete, processed=474430, healthy=9311, remaining=0
+2026/11/29 20:18:23.470125 [INFO]   → Collected 9311 healthy configs from worker_2
+2026/11/29 20:18:23.470185 [INFO]   Worker 3 (GitHub_Actions_1000015361): status=complete, processed=474430, healthy=9731, remaining=0
+2026/11/29 20:18:23.472959 [INFO]   → Collected 9731 healthy configs from worker_3
+2026/11/29 20:18:23.472977 [INFO] 
+2026/11/29 20:18:23.472982 [INFO] ╔══════════════════════════════════════════════╗
+2026/11/29 20:18:23.472987 [INFO] ║            MERGE SUMMARY                     ║
+2026/11/29 20:18:23.472992 [INFO] ╠══════════════════════════════════════════════╣
+2026/11/29 20:18:23.472998 [INFO] ║  Workers reported: 4                         ║
+2026/11/29 20:18:23.473002 [INFO] ║  Total processed:  1897721                   ║
+2026/11/29 20:18:23.473006 [INFO] ║  Total healthy:    44937                     ║
+2026/11/29 20:18:23.473010 [INFO] ║  Total failed:     1852784                   ║
+2026/11/29 20:18:23.473015 [INFO] ╚══════════════════════════════════════════════╝
+2026/11/29 20:18:23.483866 [INFO] After dedup: 44935 unique healthy configs
+2026/11/29 20:18:23.483892 [INFO] Sorting configs by speed (fastest first)...
+2026/11/29 20:18:26.563010 [INFO] Speed range: 190835 KB/s (fastest) → 0 KB/s (slowest)
+2026/11/29 20:18:26.619938 [INFO] 📋 Copied to configs/lastworked.txt (44935 configs)
+2026/11/29 20:18:26.620015 [INFO] Output file size: 10.86 MB (within limits)
+2026/11/29 20:18:26.620221 [INFO] ✅ Merge complete: 44935 healthy configs → configs/GitHub_Actions_1000015362/worked.txt
