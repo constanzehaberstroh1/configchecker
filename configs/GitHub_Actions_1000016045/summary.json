@@ -1,0 +1,73 @@
+{
+  "runner": "GitHub_Actions_1000016045",
+  "timestamp": "2026-12-25T22:30:40Z",
+  "total_failed": 1748272,
+  "total_healthy": 123581,
+  "total_processed": 1871854,
+  "workers": [
+    {
+      "chunk_id": 0,
+      "runner_name": "GitHub_Actions_1000016036",
+      "status": "complete",
+      "total_in_chunk": 467964,
+      "processed": 467964,
+      "ping_pass": 38198,
+      "ping_fail": 429766,
+      "speed_pass": 34109,
+      "speed_fail": 4089,
+      "healthy_output": 34109,
+      "remaining": 0,
+      "started_at": "2026-12-25T20:33:35Z",
+      "finished_at": "2026-12-25T22:25:37Z",
+      "duration_secs": 6721.879676444
+    },
+    {
+      "chunk_id": 1,
+      "runner_name": "GitHub_Actions_1000016038",
+      "status": "complete",
+      "total_in_chunk": 467964,
+      "processed": 467964,
+      "ping_pass": 34651,
+      "ping_fail": 433313,
+      "speed_pass": 31303,
+      "speed_fail": 3348,
+      "healthy_output": 31303,
+      "remaining": 0,
+      "started_at": "2026-12-25T20:33:27Z",
+      "finished_at": "2026-12-25T22:12:11Z",
+      "duration_secs": 5923.428024244
+    },
+    {
+      "chunk_id": 2,
+      "runner_name": "GitHub_Actions_1000016037",
+      "status": "complete",
+      "total_in_chunk": 467963,
+      "processed": 467963,
+      "ping_pass": 31278,
+      "ping_fail": 436685,
+      "speed_pass": 28324,
+      "speed_fail": 2954,
+      "healthy_output": 28324,
+      "remaining": 0,
+      "started_at": "2026-12-25T20:33:29Z",
+      "finished_at": "2026-12-25T22:09:40Z",
+      "duration_secs": 5770.764703377
+    },
+    {
+      "chunk_id": 3,
+      "runner_name": "GitHub_Actions_1000016039",
+      "status": "complete",
+      "total_in_chunk": 467963,
+      "processed": 467963,
+      "ping_pass": 33189,
+      "ping_fail": 434774,
+      "speed_pass": 29846,
+      "speed_fail": 3343,
+      "healthy_output": 29846,
+      "remaining": 0,
+      "started_at": "2026-12-25T20:33:23Z",
+      "finished_at": "2026-12-25T22:10:40Z",
+      "duration_secs": 5837.029139152
+    }
+  ]
+}
